@@ -78,7 +78,7 @@ export default function RootLayout({
           />
         </noscript>
       </head>
-      <body className={notoSansJP.className}>{children}</body>
+      <body className={notoSansJP.className}>{children}<script src="/official-shop.js" defer /></body>
     </html>
   )
 }

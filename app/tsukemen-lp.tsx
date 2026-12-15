@@ -559,6 +559,20 @@ export default function TsukemenLP() {
         <section id="purchase" className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <h2 className="text-xl md:text-3xl font-bold text-center mb-8 md:mb-12">ご購入はこちらから</h2>
+            <a
+              href="https://www.aizubrandhall.com/view/page/tsukemen"
+              target="_blank"
+              rel="noopener"
+              data-shop-position="purchase"
+              style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 16, maxWidth: 850, margin: "16px auto 24px", padding: "15px 20px", borderRadius: 12, background: "#00634c", color: "#fff", lineHeight: 1.55, textAlign: "left", textDecoration: "none" }}
+            >
+              <span>
+                <strong style={{ display: "block", color: "#fff", fontSize: 17 }}>公式オンラインショップで見る</strong>
+                <span style={{ display: "block", color: "#effff9", fontSize: 14 }}>特濃つけ麺　魚介豚骨・極にぼしの食数を選ぶ</span>
+                <small style={{ color: "#effff9", fontSize: 12 }}>公式店の価格・送料はリンク先でご確認ください。</small>
+              </span>
+              <span aria-hidden="true" style={{ fontSize: 23 }}>→</span>
+            </a>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
               {/* Yahoo!ショッピング */}
               <div className="bg-[#ffdddd] p-6 rounded-lg">
